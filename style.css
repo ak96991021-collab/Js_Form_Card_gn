@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: hsl(0, 0%, 90%);
+}
+
+:root {
+    --color: #3a3939;
+}
+
+.container {
+    width: 260px;
+    height: 380px;
+    border: 2px solid #676767;
+    border-radius: 12px;
+    padding: 6px;
+    margin: 10px auto;
+}
+
+#username,
+#email,
+#picture,
+#banner {
+    width: 100%;
+    height: 25px;
+    margin: 5px 0px;
+    padding: 14px 4px;
+    border: 1px solid #e0e0e0;
+    outline: 1px solid #e0e0e0;
+    border-radius: 4px;
+    color: var(--color);
+}
+
+label {
+    display: inline-block;
+    margin: 8px 6px;
+    color: var(--color);
+}
+
+select {
+    padding: 3px 2px;
+    border-radius: 4px;
+    border: 2px solid #e0e0e0;
+    color: var(--color);
+}
+
+textarea {
+    margin: 6px 2px;
+    width: 100%;
+    height: 100px;
+    padding: 4px;
+    border-radius: 6px;
+    outline: 2px solid #e0e0e0;
+    border: none;
+    font-size: 16px;
+    color: var(--color);
+}
+
+button {
+    padding: 8px;
+    width: 100%;
+    border: 2px solid red;
+    background-color: hsl(0, 90%, 65%);
+    color: white;
+    font-weight: 550;
+    border-radius: 4px;
+    transition: all 0.2s linear;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #fc2d2d;
+}
+
+.cards { 
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+}
+
+.card {
+    width: 240px;
+    min-height: 300px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 0px 6px #bcbcbc;
+    padding: 8px 8px 16px 8px;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.banImg {
+    width: 222px;
+    height: 100px;
+    border-radius: 8px;
+    object-fit: cover;
+    position: relative;
+}
+
+.picImg {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    border: 3px solid #fff;
+}
+
+h1 {
+    font-size: 16px;
+    font-weight: 550;
+    color: #3a3939;
+    margin: 36px 0px 0px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    font-size: 12px;
+    font-weight: 550;
+    color: #666565;
+    margin: 4px 0px 0px 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+span {
+    color: #616060;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: -10px 12px;
+}
+
+#card_gender {
+    margin-top: 12px;
+}
+
+#card_gender,
+#card_country {
+    font-weight: 550;
+    color: #363636;
+}

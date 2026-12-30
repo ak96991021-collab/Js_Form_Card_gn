@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT MANGMENT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+    
+        <input type="text" id="username" placeholder="Enter name" required>
+        <br>
+        <input type="url" id="picture" placeholder="Enter Pic URL" required>
+        <br>
+        <input type="url" id="banner" placeholder="Enter Banner Pic URL" required>
+        <br>
+        <label for="gender">Gender :</label>
+        <input type="radio" value="male" id="male" name="gender">
+        <label for="male">Male</label>
+        <input type="radio" value="female" id="female" name="gender">
+        <label for="female">Female</label>
+        <br>
+        <label for="country">Country :</label>
+        <select name="country" id="country">
+            <option value="pakistan">Pakistan</option>
+            <option value="india">India</option>
+            <option value="dubai">Dubai</option>
+            <option value="saudiarabia">Saudi Arabia</option>
+            <option value="japan">Japan</option>
+            <option value="southkorea">South Korea</option>
+        </select>
+        <br>
+        <textarea id="discription" placeholder="Enter Discription"></textarea>
+        <br>
+        <button onclick="submit()">SUBMIT</button>
+    </div>
+
+
+    <div class="cards">
+       
+
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
